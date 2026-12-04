@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brandon H. Wang</title>
+<meta name="description" content="Brandon H. Wang, M.A. student in Mathematics at Arizona State University. Dynamic mode decomposition, graph pebbling, knot theory, and constructive geometry.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1c1c1c;
+    --muted: #5f6368;
+    --rule: #e3e1dc;
+    --accent: #8c1d40;
+    --bg: #fdfcfa;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink: #e8e6e3; --muted: #a3a09b; --rule: #34322f; --accent: #e8a0b4; --bg: #161514; }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 18px/1.6 "Source Serif 4", Georgia, serif; }
+  .wrap { max-width: 740px; margin: 0 auto; padding: 56px 24px 80px; }
+  header { border-bottom: 1px solid var(--rule); padding-bottom: 26px; }
+  h1 { font-size: 2.1rem; font-weight: 600; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .role { color: var(--muted); margin: 0; }
+  nav { margin-top: 18px; font: 500 0.85rem/1.9 Inter, system-ui, sans-serif; letter-spacing: 0.02em; }
+  nav a { margin-right: 18px; white-space: nowrap; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  section { padding-top: 34px; }
+  h2 { font: 500 0.8rem/1 Inter, system-ui, sans-serif; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted); margin: 0 0 18px; }
+  p { margin: 0 0 14px; }
+  .item { margin-bottom: 22px; }
+  .item h3 { font-size: 1.08rem; font-weight: 600; margin: 0 0 2px; }
+  .meta { color: var(--muted); font-size: 0.93rem; margin: 0 0 6px; }
+  .desc { margin: 0 0 6px; }
+  .links { font: 500 0.82rem/1.5 Inter, system-ui, sans-serif; margin: 0; }
+  .links a { margin-right: 14px; }
+  .links a::before { content: "→ "; }
+  ol.pubs { padding-left: 1.3em; margin: 0; }
+  ol.pubs li { margin-bottom: 14px; padding-left: 4px; }
+  .row { display: flex; justify-content: space-between; gap: 16px; align-items: baseline; }
+  .row .when { color: var(--muted); font-size: 0.9rem; white-space: nowrap; }
+  ul.plain { list-style: none; padding: 0; margin: 0; }
+  ul.plain li { margin-bottom: 6px; }
+  footer { margin-top: 56px; padding-top: 18px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.85rem; }
+  @media (max-width: 560px) { .row { flex-direction: column; gap: 0; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>Brandon H. Wang</h1>
+    <p class="role">M.A. student in Mathematics, Arizona State University</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#publications">Publications</a>
+      <a href="#research">Research</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#awards">Awards</a>
+      <a href="cv.pdf">CV (PDF)</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>I am a thesis-track M.A. student in mathematics at Arizona State University, advised by <strong>Wenbo Tang</strong>. My thesis looks at data-driven reduced models of fluid flows: how the operators found by sliding-window dynamic mode decomposition change over time, and whether neural networks can forecast that change. I have also worked on graph pebbling, knot theory, constructive geometry, and the translation of Euler.</p>
+    <p>I hold a B.S. in Mathematics (<em>summa cum laude</em>) from ASU and a B.A. in Liberal Arts from Thomas Aquinas College. Since 2022 I have taught high school mathematics at Great Hearts.</p>
+  </section>
+
+  <section id="publications">
+    <h2>Publications &amp; Manuscripts</h2>
+    <ol class="pubs">
+      <li><em>Biquandles, Quivers, and Virtual Bridge Indices</em> (2025). With T. Khandhawit and P. Pongtanapaisan. Submitted.
+        <p class="links"><a href="https://arxiv.org/abs/2504.10396">arXiv:2504.10396</a></p></li>
+      <li><em>Two-Player Directed Graph Pebbling</em> (2026). With K. Herzinger, J. Rushall, and S. Pardo. Preprint; submitted to <em>Involve</em>.
+        <p class="meta">Winning and losing positions for directed paths, directed cycles, and digraphs containing them.</p>
+        <p class="links"><a href="papers/directed-graph-pebbling.pdf">Preprint (PDF)</a><a href="https://b00merwang.github.io/competitive-graph-pebbling/">Play the game</a><a href="https://github.com/b00merwang/competitive-graph-pebbling">Source</a></p></li>
+      <li>Leonhard Euler, <em>On the Smallest Oscillations of Rigid and Flexible Bodies. A New and Easy Method</em> (E40) (2026). English translation, Latin transcription, and reproduced figures. Preprint; submitted to <em>Euleriana</em>.
+        <p class="meta">Euler's 1740 memoir reducing small oscillations of rigid composite pendulums, flexible cords, elastic laminae, and stretched chords to an equivalent simple pendulum.</p>
+        <p class="links"><a href="papers/euler-E40-translation.pdf">Preprint (PDF)</a></p></li>
+      <li><em>A Uniform Perpendicular Construction in Constructive Plane Geometry without Parallel Postulate or Circle-Continuity</em>. Manuscript in preparation.
+        <p class="meta">Gives a perpendicular construction that applies to any input point without first deciding whether it lies on the line, addressing a question discussed by Beeson (2018).</p></li>
+    </ol>
+  </section>
+
+  <section id="research">
+    <h2>Research &amp; Projects</h2>
+
+    <div class="item">
+      <h3>Neural Network Forecasting of Sliding-Window DMD Operators</h3>
+      <p class="meta">Master's thesis, in progress &middot; Advisor: W. Tang &middot; Committee: W. Tang, E. Kostelich, J. Adriazola</p>
+      <p class="desc">Neural networks are trained on the history of sliding-window DMD operators to forecast how those operators evolve. Forecasts are judged separately on the operators, their eigenvalues, and the resulting flow fields, for test cases from synthetic kinematic flows to two-dimensional Kolmogorov flow.</p>
+      <p class="links"><a href="https://github.com/b00merwang/masters-thesis-DMD">Code (MATLAB)</a><a href="https://github.com/b00merwang/masters-thesis-DMD/blob/main/thesis/text/main.pdf">Draft (PDF)</a></p>
+    </div>
+
+    <div class="item">
+      <h3>Fourier neural operator approximation for flows</h3>
+      <p class="meta">2026 &middot; With J. DeLand, under R. Platte &middot; Presented at GS SWAM 2026, University of New Mexico</p>
+      <p class="desc">Fourier neural operators on flows of increasing difficulty: steady periodic Stokes flow (compared with DeepONet and ConvLSTM), a forced vortex governed by the Navier–Stokes equations, and real LiDAR airflow data. Input noise and multi-step unrolled training improved forecast stability.</p>
+      <p class="links"><a href="papers/fno-part1-slides.pdf">Slides, Part 1 (PDF, 79 MB)</a><a href="papers/fno-part2-slides.pdf">Slides, Part 2 (PDF)</a><a href="https://github.com/The-jdeland/FNO-Research">Code</a></p>
+    </div>
+
+    <div class="item">
+      <h3>RH-Alpoge-Reconstruction</h3>
+      <p class="meta">2026–present &middot; Contributor; maintainer: J. Adriazola</p>
+      <p class="desc">Prepared manuscript corrections, compared the manuscript against archived Lean source and the published literature with AI assistance, and reviewed and managed GitHub issues and pull requests.</p>
+      <p class="links"><a href="https://doi.org/10.5281/zenodo.24642418">Zenodo</a><a href="https://github.com/jimjamzola/RH-Alpoge-Reconstruction">GitHub</a></p>
+    </div>
+
+    <div class="item">
+      <h3>Advancing Thin-Film CdTe Solar Cells</h3>
+      <p class="meta">2026 &middot; Team presentation, Netherlands–U.S. Semiconductor Talent Programme, ASU &middot; Supervisor: F. Yan</p>
+      <p class="desc">Team proposal for CdTe/CdSeTe thin-film cells: voltage losses, carrier recombination, and long-term stability, with a path toward 25% single-cell and above 30% tandem efficiency. With R. Basaria, P. R. Challa, H. Kao, and A. Rauniyar.</p>
+      <p class="links"><a href="papers/cdte-solar-presentation.pdf">Slides (PDF)</a></p>
+    </div>
+
+    <div class="item">
+      <h3>Hub cover pebbling in graphs</h3>
+      <p class="meta">2026 &middot; With E. Perrine, under A. Czygrinow &middot; SUnMaRC 2026 talk, Northern Arizona University</p>
+      <p class="desc">Bounds on hub cover pebbling numbers for highly connected graphs and graphs of high minimum degree.</p>
+    </div>
+
+    <div class="item">
+      <h3>Biquandle coloring of the T(2,4) torus link</h3>
+      <p class="meta">2025 &middot; Under P. Pongtanapaisan &middot; SUnMaRC 2025 poster, Arizona State University</p>
+      <p class="links"><a href="papers/biquandle-T24-poster.pdf">Poster (PDF)</a></p>
+    </div>
+
+    <div class="item">
+      <h3>Other coursework projects</h3>
+      <p class="desc"><strong>Neural networks from scratch</strong> (STP 540, 2026): a single-hidden-layer network built with NumPy only. With E. Ampofo, J. Kirkpatrick, and A. Towne. <a href="papers/neural-network-from-scratch.pdf">PDF</a></p>
+      <p class="desc"><strong>The socialist calculation problem</strong> (STP 550, 2026): neural networks and tree ensembles testing whether output is less predictable under less liberalized prices, in 12 post-communist economies, 1989–2014. With M. Shin. <a href="papers/socialist-calculation-ml.pdf">PDF</a></p>
+      <p class="desc"><strong>Applied regression in SAS</strong> (STP 429, 2025): Phoenix Sky Harbor flight delays (<a href="papers/stp429-lab1.pdf">Lab 1</a>), Milwaukee Brewers wins (<a href="papers/stp429-lab2.pdf">Lab 2</a>), and Robinhood stock against S&amp;P 500 financials (<a href="papers/stp429-lab3.pdf">Lab 3</a>).</p>
+    </div>
+
+    <div class="item">
+      <h3>In the Fall of a Sparrow: Against Natural Contingency in Respect to Material Indeterminacy</h3>
+      <p class="meta">2022 &middot; Undergraduate senior thesis (B.A.), Thomas Aquinas College &middot; Passed with distinction</p>
+      <p class="desc">Argues, within a scholastic framework, that nature apart from free human action acts necessarily, answering five arguments for natural contingency. Committee: A. Andres (chair), M. Letteney, C. Decaen.</p>
+      <p class="links"><a href="papers/tac-senior-thesis.pdf">Thesis (PDF)</a></p>
+    </div>
+  </section>
+
+  <section id="teaching">
+    <h2>Teaching</h2>
+    <div class="item">
+      <div class="row"><h3>Great Hearts — Mathematics Teacher / Curriculum Developer</h3><span class="when">2022–present</span></div>
+      <p class="desc">Geometry, Algebra I/II, and Calculus I/II, taught live and asynchronously online. Develops the Calculus I/II curricula and assessments.</p>
+    </div>
+    <div class="item">
+      <div class="row"><h3>Arizona State University — Instructional Aide</h3><span class="when">2025–present</span></div>
+      <p class="desc">DAT 250, Data Science and Society.</p>
+    </div>
+  </section>
+
+  <section id="awards">
+    <h2>Awards &amp; Fellowships</h2>
+    <ul class="plain">
+      <li class="row"><span>Accelerated Master's Award, ASU Graduate College</span><span class="when">2026–2027</span></li>
+      <li class="row"><span>Don Lavoie Fellow, Mercatus Center at George Mason University</span><span class="when">Spring 2026, 2027</span></li>
+      <li class="row"><span>Netherlands–U.S. Semiconductor Talent Programme</span><span class="when">Nov. 2026</span></li>
+    </ul>
+    <p class="meta" style="margin-top:14px">Member of SIAM and the SIAM ASU Student Chapter.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <ul class="plain">
+      <li>Email: <a href="mailto:wang.brandon.26@gmail.com">wang.brandon.26@gmail.com</a></li>
+      <li>GitHub: <a href="https://github.com/b00merwang">b00merwang</a></li>
+      <li>arXiv: <a href="https://arxiv.org/abs/2504.10396">2504.10396</a></li>
+    </ul>
+  </section>
+
+  <footer>Last updated December 2026</footer>
+</div>
+</body>
+</html>
