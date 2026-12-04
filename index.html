@@ -24,6 +24,9 @@
   body { margin: 0; background: var(--bg); color: var(--ink); font: 18px/1.6 "Source Serif 4", Georgia, serif; }
   .wrap { max-width: 740px; margin: 0 auto; padding: 56px 24px 80px; }
   header { border-bottom: 1px solid var(--rule); padding-bottom: 26px; }
+  .head { display: flex; align-items: center; gap: 22px; }
+  .head img { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
+  @media (max-width: 560px) { .head img { width: 72px; height: 72px; } }
   h1 { font-size: 2.1rem; font-weight: 600; margin: 0 0 4px; letter-spacing: -0.01em; }
   .role { color: var(--muted); margin: 0; }
   nav { margin-top: 18px; font: 500 0.85rem/1.9 Inter, system-ui, sans-serif; letter-spacing: 0.02em; }
@@ -54,8 +57,13 @@
 <div class="wrap">
 
   <header>
-    <h1>Brandon H. Wang</h1>
-    <p class="role">M.A. student in Mathematics, Arizona State University</p>
+    <div class="head">
+      <img src="photo.jpg" alt="Brandon H. Wang">
+      <div>
+        <h1>Brandon H. Wang</h1>
+        <p class="role">M.A. student in Mathematics, Arizona State University</p>
+      </div>
+    </div>
     <nav>
       <a href="#about">About</a>
       <a href="#publications">Publications</a>
